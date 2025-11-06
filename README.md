@@ -86,13 +86,6 @@ Displays top 10 *Action-Adventure* movies with high ratings.
   pyinstaller --onefile --noconsole main.py
   ```
 
----
-
-## 📸 Screenshot (Optional)
-_Add a screenshot of your GUI here:_
-```
-![App Screenshot](screenshot.png)
-```
 
 ---
 
@@ -100,3 +93,5 @@ _Add a screenshot of your GUI here:_
 **Nischal Pokharel**  
 B.Tech in Artificial Intelligence, Kathmandu University  
 [GitHub @pa-nischal](https://github.com/pa-nischal) | [Twitter @pa_nischal](https://x.com/pa_nischal)
+
+[LinkedIn (https://www.linkedin.com/in/nischal-pokharel-300549368/)]
